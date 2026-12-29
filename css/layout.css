@@ -1,0 +1,96 @@
+.wrap { width: 100%; max-width: 956px; margin: 0 auto; padding: 0 8px; }
+
+header { background: #2f2117 url(../assets/dirt.png); }
+header .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; min-height: 48px; }
+.logo { display: block; }
+.logo img { display: block; width: 248px; height: 40px; }
+.side { margin-left: auto; color: #aaa; font-size: 15px; font-weight: bold; }
+
+nav ul { display: flex; gap: 10px; margin: 0; padding: 0; list-style: none; }
+nav a, nav a:hover { color: #fff; font-size: 15px; font-weight: bold; }
+
+main.wrap { padding-top: 32px; padding-bottom: 32px; }
+.columns { display: flex; gap: 44px; }
+.content { flex: 1; min-width: 0; }
+aside { flex: 0 0 300px; text-align: center; }
+
+.video { position: relative; aspect-ratio: 9 / 5; margin-bottom: 24px; background: #000; }
+.video img, .video iframe { display: block; width: 100%; height: 100%; border: 0; object-fit: cover; }
+.video button {
+  position: absolute; top: 50%; left: 50%;
+  width: 72px; height: 50px; margin: -25px 0 0 -36px;
+  border: 0; border-radius: 6px;
+  background: #d8201c; color: #fff; font-size: 22px; cursor: pointer;
+}
+
+.friends { display: block; margin: 0 auto 26px; }
+
+.button {
+  display: block; width: 212px; margin: 0 auto 18px; padding: 8px 0;
+  border: 1px solid #a8640f; border-radius: 5px;
+  background: linear-gradient(#f79a2c, #b96d18);
+  color: #fff; font-size: 25px; line-height: 1.1;
+}
+.button:hover { filter: brightness(1.1); text-decoration: none; }
+
+footer.wrap { padding-top: 16px; padding-bottom: 28px; color: #999; font-size: 11px; }
+
+@media (max-width: 720px) {
+  .columns { flex-direction: column; gap: 24px; }
+  aside { flex: none; }
+}
+
+.updates { margin: 0 0 18px; padding: 0; list-style: none; }
+article { margin-top: 28px; padding-top: 4px; border-top: 1px solid #3a3a3b; }
+article h2 { margin-top: 16px; }
+article h3 { margin: 0 0 4px; color: #fff; font-size: 13px; }
+article time { display: block; margin-bottom: 14px; color: #999; font-size: 11px; }
+.changes { margin: 0 0 18px; padding: 0; list-style: none; }
+
+.picker { position: relative; width: 212px; margin: 0 auto 14px; }
+.picker button { border: 0; color: #fff; font: 13px Arial, Helvetica, sans-serif; cursor: pointer; }
+.picker .picked {
+  display: flex; justify-content: space-between; align-items: center;
+  width: 100%; padding: 8px 12px;
+  border: 1px solid #000;
+  background: #2f2117 url(../assets/dirt.png);
+  font-size: 15px; font-weight: bold;
+}
+.picked::after { content: ""; border: 5px solid transparent; border-top-color: #fff; transform: translateY(3px); }
+.picked[aria-expanded=true]::after { transform: translateY(-3px) rotate(180deg); }
+.menu {
+  position: absolute; z-index: 1; top: 100%; left: 50%;
+  display: flex; width: 300px; margin-left: -150px;
+  border: 1px solid #000; background: #2b2b2c;
+}
+.menu[hidden] { display: none; }
+.menu ul { position: relative; margin: 0; padding: 0; list-style: none; }
+.versions { flex: 0 0 84px; background: #1c1c1d; }
+.updates { flex: 1; height: 246px; overflow-y: auto; }
+.menu button {
+  display: flex; justify-content: space-between; align-items: center;
+  width: 100%; padding: 7px 10px;
+  background: none; text-align: left;
+}
+.menu button:hover { background: #444; }
+.menu [aria-pressed=true] { background: #595959; font-weight: bold; }
+.menu small { color: #aaa; font-size: 11px; font-weight: normal; }
+
+.download { margin-bottom: 32px; }
+.download h2 { margin-top: 0; font-size: 22px; }
+.download p { margin-bottom: 12px; }
+.download .button { width: 232px; margin: 0; font-size: 18px; text-align: center; }
+.download summary {
+  display: flex; justify-content: flex-end;
+  padding: 8px; border-bottom: 1px solid #3a3a3b;
+  color: #aaa; list-style: none; cursor: pointer;
+}
+.download summary::-webkit-details-marker { display: none; }
+.download summary:hover { color: #fff; }
+.download [open] svg { transform: rotate(180deg); }
+.download ul {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 0 32px;
+  margin: 8px 0 0; padding: 0; list-style: none;
+}
+.download li { display: flex; justify-content: space-between; align-items: center; padding: 5px 0; }
+.download small { color: #999; font-size: 11px; }

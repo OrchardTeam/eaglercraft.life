@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eaglercraft</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="index.html"><img src="assets/logo.png" alt="Eaglercraft"></a>
+      <nav><ul>
+        <li><a href="index.html" class="on">Home</a></li>
+        <li><a href="game.html">Game</a></li>
+        <li><a href="news.html">News</a></li>
+        <li><a href="download.html">Downloads</a></li>
+    </ul></nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="columns">
+       <section class="content">
+      <div class="video" id="video"><img src="assets/GETPICOFMCLATER"></div>
+        <p>Eaglercraft is Minecraft Java running right in your browser. It's not a clone or a knockoff, it's the real Java game turned into JavaScript (or WebAssembly) so it can open in a tab.</p>
+        <p>lax1dude started it in late 2021 with help from ayunami2000. The first version was 1.5.2, and then 1.8.8 came out in December 2022 as EaglercraftX. That's the one most servers run. After that other people started porting more versions, like PeytonPlayz585 who did 1.12.2.</p>
+        <h2>How it works</h2>
+        <p>Browsers can't run Java, so Eaglercraft uses TeaVM. It's a compiler that takes compiled Java code and turns it into JavaScript or WebAssembly, which browsers can run. The game logic is still Minecraft's, it just gets built for a browser instead of a PC.</p>
+        <p>TeaVM can't do everything though. Normal Minecraft draws with OpenGL and saves to your hard drive, and a web page can't do either. So lax1dude rewrote those parts. Graphics go through WebGL, worlds save in the browser's own storage (IndexedDB+Local Storage), and singleplayer runs its server in the background of the same tab.</p>
+        <p>Multiplayer had to change too, since browsers can't connect to a normal Minecraft server. Eaglercraft uses WebSockets, and servers add a plugin called EaglerXServer to let those players in. Shared worlds use WebRTC, which connects you to your friends directly.</p>
+        <p>There's also a WebAssembly version of 1.8.8. It runs faster than the JavaScript one, but you need a newer browser for it.</p>
+        <h2>Playing</h2>
+        <p>Play by yourself or play with others. Your worlds save in the browser, and you can export them as a file to back them up or move them to another computer. And there's multiplayer support! Join a server, or open your own world and send your friends the join code.</p>
+        <p>You can also use your own skin, add 1.8 resource packs, and turn on shaders if your computer can handle it. Pick a <a href="#picker">version</a> and start playing.</p>
+    </section>
+      <aside>
+        <img class="friends" src="assets/jew.png">
+        <div class="picker" id="picker"></div>
+        <a class="button" id="launch">Play Now!</a>
+        <p>or <a href="download.html">download a version</a></p>
+      </aside>
+    </div>
+  </main>
+  <footer class="wrap">Not affiliated with Mojang or Microsoft.</footer>
+  <script src="js/config.js"></script>
+  <script src="js/picker.js"></script>
+  <script src="js/launcher.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
