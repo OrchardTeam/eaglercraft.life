@@ -1,5 +1,7 @@
 # eaglercraft.life
 
+ALTERNATIVE: https://git.shadownetwork.shop/Eaglercraft.Life/Eaglercraft.Life
+
 The source for https://eaglercraft.life, a site for playing and downloading Eaglercraft. It looks like the old minecraft.net and lets you pick the exact update, like 1.8.8 u19 or 1.5.2 22w43a.
 
 It's plain HTML, CSS and JS.
